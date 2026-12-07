@@ -1,0 +1,13 @@
+# Normalizzazione dei file di testo
+* text=auto eol=lf
+
+# Script Windows
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# File binari
+*.jar binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.zip binary
