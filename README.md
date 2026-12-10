@@ -113,11 +113,17 @@ mvn clean verify
 
 ## Stato del progetto
 
-Il progetto è attualmente in fase di sviluppo iniziale.
+- [x] M0 — Configurazione dell'ambiente di sviluppo
+- [x] M1 — Normalizzazione numerica
+- [ ] M2 — Modelli dati JSON e validazione delle risposte
 
-Versione corrente: `0.1.0-SNAPSHOT`.
+Il componente di normalizzazione numerica è implementato
+e verificato mediante 109 test automatici, tutti superati.
 
-Le funzionalità sperimentali non sono ancora implementate.
+## Documentazione tecnica
+
+- [Specifica della normalizzazione numerica](docs/NUMERIC_NORMALIZATION.md)
+- [Roadmap implementativa](ROADMAP.md)
 
 ## Autore
 
