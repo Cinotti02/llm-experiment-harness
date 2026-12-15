@@ -48,7 +48,7 @@ Il software viene progettato secondo i seguenti principi:
 | Java | 25 LTS |
 | Eclipse Temurin | 25.0.5.1 |
 | Apache Maven | 3.9.9 |
-| JUnit Jupiter | 5.13.4 |
+| JUnit Jupiter | 5.14.0 |
 | Git | 2.48.1 |
 
 ## Struttura del progetto
@@ -115,14 +115,19 @@ mvn clean verify
 
 - [x] M0 — Configurazione dell'ambiente di sviluppo
 - [x] M1 — Normalizzazione numerica
-- [ ] M2 — Modelli dati JSON e validazione delle risposte
+- [x] M2 — Modelli dati JSON e validazione delle risposte
 
 Il componente di normalizzazione numerica è implementato
 e verificato mediante 109 test automatici, tutti superati.
 
+La suite completa contiene 319 test e verifica anche i modelli,
+la validazione degli output e la serializzazione dell'input del Judge.
+
 ## Documentazione tecnica
 
 - [Specifica della normalizzazione numerica](docs/NUMERIC_NORMALIZATION.md)
+- [Contratto JSON preliminare del Solver](docs/SOLVER_JSON_CONTRACT.md)
+- [Contratto JSON preliminare del Judge](docs/JUDGE_JSON_CONTRACT.md)
 - [Roadmap implementativa](ROADMAP.md)
 
 ## Autore
