@@ -116,18 +116,20 @@ mvn clean verify
 - [x] M0 — Configurazione dell'ambiente di sviluppo
 - [x] M1 — Normalizzazione numerica
 - [x] M2 — Modelli dati JSON e validazione delle risposte
+- [x] M3 - Persistenza locale e prova di ripresa
 
 Il componente di normalizzazione numerica è implementato
 e verificato mediante 109 test automatici, tutti superati.
 
-La suite completa contiene 319 test e verifica anche i modelli,
-la validazione degli output e la serializzazione dell'input del Judge.
+La suite completa contiene 350 test. La prova di ripresa di M3
+conserva C3 come invalido e genera soltanto C4 e C5 alla riapertura.
 
 ## Documentazione tecnica
 
 - [Specifica della normalizzazione numerica](docs/NUMERIC_NORMALIZATION.md)
 - [Contratto JSON preliminare del Solver](docs/SOLVER_JSON_CONTRACT.md)
 - [Contratto JSON preliminare del Judge](docs/JUDGE_JSON_CONTRACT.md)
+- [Prova di ripresa di M3](docs/M3_RESUME_TEST.md)
 - [Roadmap implementativa](ROADMAP.md)
 
 ## Autore
