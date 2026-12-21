@@ -130,7 +130,6 @@ conserva C3 come invalido e genera soltanto C4 e C5 alla riapertura.
 - [Contratto JSON preliminare del Solver](docs/SOLVER_JSON_CONTRACT.md)
 - [Contratto JSON preliminare del Judge](docs/JUDGE_JSON_CONTRACT.md)
 - [Prova di ripresa di M3](docs/M3_RESUME_TEST.md)
-- [Roadmap implementativa](ROADMAP.md)
 
 ## Autore
 
